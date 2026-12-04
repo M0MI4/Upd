@@ -1,0 +1,395 @@
+{
+  "package": {
+    "downloadUrlList_arm64-v8a": [
+      "https://github.com/yashoncode/meetube/releases/download/v3.7.0/MeeTube_3.7.0_arm64-v8a.apk"
+    ],
+    "downloadSize_arm64-v8a": 36611216,
+    "downloadUrlList_armeabi-v7a": [
+      "https://github.com/yashoncode/meetube/releases/download/v3.7.0/MeeTube_3.7.0_armeabi-v7a.apk"
+    ],
+    "downloadSize_armeabi-v7a": 34589742,
+    "downloadUrlList_x86": [
+      "https://github.com/yashoncode/meetube/releases/download/v3.7.0/MeeTube_3.7.0_x86.apk"
+    ],
+    "downloadSize_x86": 37034242,
+    "downloadUrlList": [
+      "https://github.com/yashoncode/meetube/releases/download/v3.7.0/MeeTube_3.7.0_universal.apk"
+    ],
+    "downloadSize": 48862951
+  },
+  "3.7.0": {
+    "versionCode": 30700,
+    "changelog": [
+      "Sheet style",
+      "A new nav bar page",
+      "Your face on the You tab",
+      "Glow speed",
+      "Downloads work offline again",
+      "Tap the seekbar to jump",
+      "If MeeTube makes your day a little better, please consider buying me a coffee (sudo brew coffee in About). It keeps the updates coming. No pressure at all, thank you for being here ❤️"
+    ],
+    "changelog_es": [
+      "Estilo de hoja",
+      "Una nueva página de la barra de navegación",
+      "Tu cara en la pestaña Tú",
+      "velocidad de resplandor",
+      "Las descargas vuelven a funcionar sin conexión",
+      "Toca la barra de búsqueda para saltar",
+      "Si MeeTube te alegra un poco el día, considera invitarme a un café (sudo brew coffee en Acerca de). Así siguen llegando las actualizaciones. Sin ninguna presión, gracias por estar aquí ❤️"
+    ],
+    "changelog_tr": [
+      "Sayfa stili",
+      "Yeni bir gezinme çubuğu sayfası",
+      "Sen sekmesindeki yüzünüz",
+      "Parlama hızı",
+      "İndirilenler tekrar çevrimdışı çalışıyor",
+      "Atlamak için arama çubuğuna dokunun",
+      "MeeTube gününüzü biraz daha iyi hale getirecekse, lütfen bana bir kahve almayı düşünün (Hakkında'da sudo demleme kahve). Güncellemelerin gelmesini sağlıyor. Hiçbir baskı yok, burada olduğunuz için teşekkürler ❤️"
+    ],
+    "changelog_vi": [
+      "Kiểu trang tính",
+      "Một trang thanh điều hướng mới",
+      "Khuôn mặt của bạn trên tab Bạn",
+      "Tốc độ phát sáng",
+      "Tải xuống hoạt động ngoại tuyến trở lại",
+      "Nhấn vào thanh tìm kiếm để nhảy",
+      "Nếu MeeTube làm cho ngày của bạn tốt hơn một chút, vui lòng cân nhắc việc mua cho tôi một ly cà phê (sudo brew cà phê trong Giới thiệu). Nó giữ cho các bản cập nhật sắp tới. Không có áp lực gì cả, cảm ơn vì đã ở đây ❤️"
+    ],
+    "changelog_ar": [
+      "نمط الورقة",
+      "صفحة شريط تنقل جديدة",
+      "وجهك في علامة التبويب \"أنت\".",
+      "سرعة التوهج",
+      "التنزيلات تعمل دون اتصال مرة أخرى",
+      "اضغط على شريط البحث للقفز",
+      "إذا كان MeeTube يجعل يومك أفضل قليلاً، فيرجى التفكير في شراء قهوة لي (قهوة سودو في \"حول\"). إنها تحافظ على التحديثات القادمة. لا يوجد ضغط على الإطلاق، شكرًا لوجودكم هنا ❤️"
+    ],
+    "changelog_pl": [
+      "Styl arkusza",
+      "Nowa strona paska nawigacyjnego",
+      "Twoja twarz na karcie Ty",
+      "Prędkość blasku",
+      "Pobieranie znów działa w trybie offline",
+      "Kliknij pasek wyszukiwania, aby skoczyć",
+      "Jeśli MeeTube sprawi, że Twój dzień będzie choć trochę lepszy, rozważ zakup mi kawy (sudo parzenie kawy w O mnie). Dzięki temu aktualizacje będą stale napływać. Żadnego ciśnienia, dziękuję, że jesteś ❤️"
+    ],
+    "changelog_zh": [
+      "板材样式",
+      "新的导航栏页面",
+      "“您”选项卡上您的脸",
+      "发光速度",
+      "再次离线下载",
+      "点击搜索栏即可跳跃",
+      "如果 MeeTube 让你的一天变得更好一点，请考虑给我买一杯咖啡（关于中的 sudo 冲泡咖啡）。它不断更新。完全没有压力，谢谢你们的到来❤️"
+    ],
+    "changelog_ro": [
+      "Stilul cearceaf",
+      "O nouă pagină cu bara de navigare",
+      "Fața ta în fila Tu",
+      "Viteza strălucirii",
+      "Descărcările funcționează din nou offline",
+      "Atingeți bara de căutare pentru a sări",
+      "Dacă MeeTube îți face ziua un pic mai bună, te rog să-mi cumperi o cafea (sudo brew coffee în Despre). Continuă să vină actualizările. Nicio presiune, vă mulțumesc că sunteți aici ❤️"
+    ],
+    "changelog_ru": [
+      "Стиль листа",
+      "Новая страница панели навигации",
+      "Ваше лицо на вкладке «Вы»",
+      "Скорость свечения",
+      "Загрузки снова работают в автономном режиме",
+      "Нажмите на панель поиска, чтобы прыгнуть",
+      "Если MeeTube сделает ваш день немного лучше, подумайте о том, чтобы купить мне кофе (sudo Brew Coffee в разделе «О программе»). Это позволяет получать обновления. Никакого давления, спасибо, что вы здесь ❤️"
+    ],
+    "changelog_pt": [
+      "Estilo de folha",
+      "Uma nova página da barra de navegação",
+      "Seu rosto na guia Você",
+      "Velocidade de brilho",
+      "Os downloads funcionam off-line novamente",
+      "Toque na barra de busca para pular",
+      "Se MeeTube tornar o seu dia um pouco melhor, considere comprar um café para mim (sudo preparar café em Sobre). Ele mantém as atualizações chegando. Sem pressão nenhuma, obrigado por estar aqui ❤️"
+    ],
+    "changelog_zh-TW": [
+      "板材樣式",
+      "新的導覽列頁面",
+      "「您」標籤上您的臉",
+      "發光速度",
+      "再次離線下載",
+      "點擊搜尋欄即可跳躍",
+      "如果 MeeTube 讓你的一天變得更好一點，請考慮為我買一杯咖啡（關於中的 sudo 沖泡咖啡）。它不斷更新。完全沒有壓力，謝謝你們的到來❤️"
+    ]
+  },
+  "3.6.8": {
+    "versionCode": 30608,
+    "changelog": [
+      "Player buttons, your way",
+      "Save on Shorts",
+      "Timed comments like YouTube",
+      "No more missed uploads",
+      "Your icon everywhere",
+      "music.youtube.com links open in MeeTube"
+    ],
+    "changelog_es": [
+      "Botones del reproductor, a tu manera",
+      "Ahorre en pantalones cortos",
+      "Comentarios cronometrados como YouTube",
+      "No más cargas perdidas",
+      "Tu ícono en todas partes",
+      "Los enlaces de music.youtube.com se abren en MeeTube"
+    ],
+    "changelog_tr": [
+      "Oyuncu düğmeleri, sizin yönteminiz",
+      "Shorts'ta tasarruf edin",
+      "YouTube gibi zamanlı yorumlar",
+      "Artık kaçırılan yükleme yok",
+      "Her yerde simgeniz",
+      "music.youtube.com bağlantıları MeeTube'da açılır"
+    ],
+    "changelog_vi": [
+      "Nút trình phát, theo cách của bạn",
+      "Tiết kiệm tiền mua video ngắn",
+      "Nhận xét theo thời gian như YouTube",
+      "Không còn video tải lên bị bỏ lỡ",
+      "Biểu tượng của bạn ở mọi nơi",
+      "Các liên kết music.youtube.com mở trong MeeTube"
+    ],
+    "changelog_ar": [
+      "أزرار المشغل، طريقك",
+      "حفظ على السراويل القصيرة",
+      "تعليقات موقوتة مثل يوتيوب",
+      "لا مزيد من التحميلات الفائتة",
+      "ايقونتك في كل مكان",
+      "روابط music.youtube.com مفتوحة في MeeTube"
+    ],
+    "changelog_pl": [
+      "Przyciski odtwarzacza, na Twój sposób",
+      "Oszczędzaj na szortach",
+      "Komentarze czasowe, takie jak YouTube",
+      "Nigdy więcej nieodebranych plików",
+      "Twoja ikona wszędzie",
+      "Linki do music.youtube.com otwierają się w MeeTube"
+    ],
+    "changelog_zh": [
+      "播放器按钮，随心所欲",
+      "节省短裤费用",
+      "像 YouTube 一样定时评论",
+      "不再错过上传",
+      "你的图标无处不在",
+      "music.youtube.com 链接在 MeeTube 打开"
+    ],
+    "changelog_ro": [
+      "Butoanele jucătorului, în felul tău",
+      "Economisiți la pantaloni scurți",
+      "Comentarii cronometrate precum YouTube",
+      "Nu mai există încărcări ratate",
+      "Pictograma ta peste tot",
+      "linkurile music.youtube.com se deschid în MeeTube"
+    ],
+    "changelog_ru": [
+      "Кнопки проигрывателя, по-вашему",
+      "Экономьте на шортах",
+      "Комментарии по времени, такие как YouTube",
+      "Больше никаких пропущенных загрузок",
+      "Ваша иконка повсюду",
+      "Ссылки на music.youtube.com открываются в MeeTube"
+    ],
+    "changelog_pt": [
+      "Botões do jogador, do seu jeito",
+      "Economize em Shorts",
+      "Comentários cronometrados como o YouTube",
+      "Chega de uploads perdidos",
+      "Seu ícone em todos os lugares",
+      "Links music.youtube.com abrem em MeeTube"
+    ],
+    "changelog_zh-TW": [
+      "播放器按鈕，隨心所欲",
+      "節省短褲費用",
+      "像 YouTube 一樣定時評論",
+      "不再錯過上傳",
+      "你的圖標無所不在",
+      "music.youtube.com 連結在 MeeTube 打開"
+    ]
+  },
+  "3.6.5": {
+    "versionCode": 30605,
+    "changelog": [
+      "Gemini AI - Ask anything on videos",
+      "Notifications page",
+      "Home screen widgets",
+      "Dual captions",
+      "A transcript you can learn from",
+      "Tablet layout"
+    ],
+    "changelog_es": [
+      "Gemini AI - Pregunta lo que quieras sobre los vídeos",
+      "Página de notificaciones",
+      "Widgets en la pantalla de inicio",
+      "Subtítulos dobles",
+      "Una transcripción para aprender",
+      "Diseño para tablets"
+    ],
+    "changelog_tr": [
+      "Gemini AI - Videolarla ilgili her şeyi sorun",
+      "Bildirimler sayfası",
+      "Ana ekran widget'ları",
+      "Çift altyazı",
+      "Öğrenebileceğiniz bir transkript",
+      "Tablet düzeni"
+    ],
+    "changelog_vi": [
+      "Gemini AI - Hỏi bất cứ điều gì trên video",
+      "Trang thông báo",
+      "Tiện ích màn hình chính",
+      "Chú thích kép",
+      "Một bảng điểm bạn có thể học hỏi từ",
+      "Bố cục máy tính bảng"
+    ],
+    "changelog_ar": [
+      "Gemini AI - اسأل أي شيء على مقاطع الفيديو",
+      "صفحة الإخطارات",
+      "الحاجيات الشاشة الرئيسية",
+      "التسميات التوضيحية المزدوجة",
+      "نسخة يمكنك التعلم منها",
+      "تخطيط الجهاز اللوحي"
+    ],
+    "changelog_pl": [
+      "Gemini AI – pytaj o wszystko w filmach",
+      "Strona powiadomień",
+      "Widżety ekranu głównego",
+      "Podwójne napisy",
+      "Transkrypcja, z której możesz się uczyć",
+      "Układ tabletu"
+    ],
+    "changelog_zh": [
+      "Gemini AI - 在视频上提问",
+      "通知页面",
+      "主屏幕小部件",
+      "双字幕",
+      "一份你可以学习的成绩单",
+      "平板电脑布局"
+    ],
+    "changelog_ro": [
+      "Gemeni AI - Întrebați orice despre videoclipuri",
+      "Pagina de notificări",
+      "Widgeturi pe ecranul de pornire",
+      "Subtitrări duble",
+      "O transcriere din care poți învăța",
+      "Dispunerea tabletei"
+    ],
+    "changelog_ru": [
+      "Gemini AI — спрашивайте что угодно на видео",
+      "Страница уведомлений",
+      "Виджеты на главном экране",
+      "Двойные субтитры",
+      "Стенограмма, из которой вы можете узнать",
+      "Планшетный макет"
+    ],
+    "changelog_pt": [
+      "Gemini AI – Pergunte qualquer coisa em vídeos",
+      "Página de notificações",
+      "Widgets da tela inicial",
+      "Legendas duplas",
+      "Uma transcrição com a qual você pode aprender",
+      "Layout do tablet"
+    ],
+    "changelog_zh-TW": [
+      "Gemini AI - 在影片上提問",
+      "通知頁面",
+      "主螢幕小工具",
+      "雙字幕",
+      "一份你可以學習的成績單",
+      "平板電腦佈局"
+    ]
+  },
+  "3.6.4": {
+    "versionCode": 30604,
+    "changelog": [
+      "Downloads are way faster",
+      "Pick what to download from a playlist",
+      "Games in the song player",
+      "Show what you play on Discord",
+      "Search inside a channel",
+      "New launch animations"
+    ],
+    "changelog_es": [
+      "Descargas mucho más rápidas",
+      "Elige qué descargar de una lista",
+      "Juegos en el reproductor de canciones",
+      "Muestra en Discord lo que reproduces",
+      "Busca dentro de un canal",
+      "Nuevas animaciones de inicio"
+    ],
+    "changelog_tr": [
+      "İndirmeler çok daha hızlı",
+      "Çalma listesinden ne indireceğinizi seçin",
+      "Şarkı oynatıcısındaki oyunlar",
+      "Discord'da ne oynadığınızı gösterin",
+      "Kanal içinde arama yapın",
+      "Yeni lansman animasyonları"
+    ],
+    "changelog_vi": [
+      "Tải xuống nhanh hơn nhiều",
+      "Chọn nội dung để tải xuống từ danh sách phát",
+      "Trò chơi trong trình phát bài hát",
+      "Hiển thị những gì bạn chơi trên Discord",
+      "Tìm kiếm bên trong một kênh",
+      "Hoạt hình ra mắt mới"
+    ],
+    "changelog_ar": [
+      "التنزيلات أسرع بكثير",
+      "اختر ما تريد تنزيله من قائمة التشغيل",
+      "الألعاب في مشغل الأغاني",
+      "اعرض ما تلعبه على Discord",
+      "البحث داخل القناة",
+      "الرسوم المتحركة إطلاق جديدة"
+    ],
+    "changelog_pl": [
+      "Pobieranie jest znacznie szybsze",
+      "Wybierz, co chcesz pobrać z listy odtwarzania",
+      "Gry w odtwarzaczu piosenek",
+      "Pokaż w co grasz na Discordzie",
+      "Wyszukaj w kanale",
+      "Nowe animacje uruchamiania"
+    ],
+    "changelog_zh": [
+      "下载速度更快",
+      "从播放列表中选择要下载的内容",
+      "歌曲播放器中的游戏",
+      "显示您在 Discord 上玩的游戏",
+      "在频道内搜索",
+      "新的启动动画"
+    ],
+    "changelog_ro": [
+      "Descărcările sunt mult mai rapide",
+      "Alegeți ce să descărcați dintr-o listă de redare",
+      "Jocuri în playerul de melodii",
+      "Arată ce joci pe Discord",
+      "Căutați în interiorul unui canal",
+      "Noi animații de lansare"
+    ],
+    "changelog_ru": [
+      "Загрузка происходит намного быстрее",
+      "Выберите, что скачать из плейлиста",
+      "Игры в проигрывателе песен",
+      "Покажи, во что ты играешь, в Discord",
+      "Поиск внутри канала",
+      "Новые анимации запуска"
+    ],
+    "changelog_pt": [
+      "Os downloads são muito mais rápidos",
+      "Escolha o que baixar de uma playlist",
+      "Jogos no reprodutor de música",
+      "Mostre o que você toca no Discord",
+      "Pesquisar dentro de um canal",
+      "Novas animações de lançamento"
+    ],
+    "changelog_zh-TW": [
+      "下載速度更快",
+      "從播放清單中選擇要下載的內容",
+      "歌曲播放器中的遊戲",
+      "顯示您在 Discord 上玩的遊戲",
+      "在頻道內搜尋",
+      "新的啟動動畫"
+    ]
+  }
+}
